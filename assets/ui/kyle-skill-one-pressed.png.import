@@ -2,19 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6owj1bjxr3ee"
-path="res://.godot/imported/kyle-skill-1_maria_specular.png-2495aa3b83f9093fd3ccee6bf9c8f4ef.ctex"
+uid="uid://bwi8x6l5krwuu"
+path="res://.godot/imported/kyle-skill-one-pressed.png-ffec1104fa85869638e0bd2ae449043d.ctex"
 metadata={
 "vram_texture": false
-}
-generator_parameters={
-"md5": "970cef868136a7a401862f8b33567670"
 }
 
 [deps]
 
-source_file="res://assets/characters/kyle-skill-1_maria_specular.png"
-dest_files=["res://.godot/imported/kyle-skill-1_maria_specular.png-2495aa3b83f9093fd3ccee6bf9c8f4ef.ctex"]
+source_file="res://assets/ui/kyle-skill-one-pressed.png"
+dest_files=["res://.godot/imported/kyle-skill-one-pressed.png-ffec1104fa85869638e0bd2ae449043d.ctex"]
 
 [params]
 
@@ -24,7 +21,7 @@ compress/lossy_quality=0.7
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=true
+mipmaps/generate=false
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

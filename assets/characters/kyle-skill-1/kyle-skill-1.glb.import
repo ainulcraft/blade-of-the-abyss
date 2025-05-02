@@ -3,13 +3,12 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bu3vlo5c3sjba"
-path="res://.godot/imported/kyle-skill-1.glb-125ae34d6e2a838b75b519593964274c.scn"
+uid="uid://dxud6ojrg34gb"
+valid=false
 
 [deps]
 
-source_file="res://assets/characters/kyle-skill-1.glb"
-dest_files=["res://.godot/imported/kyle-skill-1.glb-125ae34d6e2a838b75b519593964274c.scn"]
+source_file="res://assets/characters/kyle-skill-1/kyle-skill-1.glb"
 
 [params]
 
