@@ -2,9 +2,9 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djoup08i5qc47"
-path.s3tc="res://.godot/imported/Kyle_Desain tanpa judul (3).png-135ff5546a79c6a1be4ba8682ce48dc4.s3tc.ctex"
-path.etc2="res://.godot/imported/Kyle_Desain tanpa judul (3).png-135ff5546a79c6a1be4ba8682ce48dc4.etc2.ctex"
+uid="uid://dq3fan2dopacl"
+path.s3tc="res://.godot/imported/Kyle_Desain tanpa judul (3).png-4ac5eb365cc28362953603b5fc04e9aa.s3tc.ctex"
+path.etc2="res://.godot/imported/Kyle_Desain tanpa judul (3).png-4ac5eb365cc28362953603b5fc04e9aa.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -15,8 +15,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/characters/Kyle_Desain tanpa judul (3).png"
-dest_files=["res://.godot/imported/Kyle_Desain tanpa judul (3).png-135ff5546a79c6a1be4ba8682ce48dc4.s3tc.ctex", "res://.godot/imported/Kyle_Desain tanpa judul (3).png-135ff5546a79c6a1be4ba8682ce48dc4.etc2.ctex"]
+source_file="res://assets/characters/kyle/Kyle_Desain tanpa judul (3).png"
+dest_files=["res://.godot/imported/Kyle_Desain tanpa judul (3).png-4ac5eb365cc28362953603b5fc04e9aa.s3tc.ctex", "res://.godot/imported/Kyle_Desain tanpa judul (3).png-4ac5eb365cc28362953603b5fc04e9aa.etc2.ctex"]
 
 [params]
 
