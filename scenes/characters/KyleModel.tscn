@@ -165,7 +165,7 @@ bones/103/position = Vector3(1.19212e-07, 7.63208, -1.02818e-06)
 bones/104/position = Vector3(-2.92063e-06, 7.63207, -2.80142e-06)
 
 [node name="Father_Sword" parent="Armature/Skeleton3D" index="0"]
-transform = Transform3D(-0.557437, 0.337512, 0.902411, -0.33749, 0.90811, -0.548117, -0.902418, -0.548105, -0.352445, -24.1053, 29.8162, -89.3987)
+transform = Transform3D(-0.557437, 0.337512, 0.90241, -0.337489, 0.908111, -0.548117, -0.902419, -0.548103, -0.352446, -24.1053, 29.8162, -89.3982)
 
 [node name="SwordHitBox" type="Area3D" parent="Armature/Skeleton3D/Father_Sword" index="1"]
 transform = Transform3D(0.909925, -0.807816, -3.01422, -0.172496, 2.96544, -0.9223, 3.27602, 0.380517, 0.788649, -34.3859, 48.2929, -7.31766)
